@@ -4,3 +4,4 @@ Welcome to the OOP21_termproject wiki!
 * 이름 : 김도연  메일: dobbidd0@gmail.com
 * 이름 : 유우정  메일: ywj98@naver.com
 * 이름 : 이유진  메일: wlslwlsl808@gmail.com
+* 이름 : 최두혁  메일: engur9902@gmail.com
