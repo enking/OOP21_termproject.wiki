@@ -14,5 +14,6 @@ Download json-simple-1.1.1.jar file
 ### 4. Click on Configure build path at the bottom.
 ### 5. In the new build path window that appears, click the Libraries tab.
 ### 6. Click Add External JARs on the right to attach the file downloaded above.
+### 7. Finish
 
 
