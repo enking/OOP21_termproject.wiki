@@ -1,8 +1,10 @@
-Welcome to the OOP21_termproject wiki!
 # Java program to manage your daily routine: Object Oriented Program
 
-### 이름 메일 작성 부탁드립니다
-* 이름 : 김도연  메일: dobbidd0@gmail.com
-* 이름 : 유우정  메일: ywj98@naver.com
-* 이름 : 이유진  메일: wlslwlsl808@gmail.com
-* 이름 : 최두혁  메일: engur9902@gmail.com
+The user is given three options. First, the lunch menu is recommended. Second, it notes and manages the user's schedule. Finally, the user can check the weather so that the user can know the weather forecast.
+
+## Presentation Link
+
+## Build
+### 1. Build Path
+> https://code.google.com/archive/p/json-simple/downloads
+
