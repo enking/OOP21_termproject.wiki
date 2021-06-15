@@ -6,7 +6,13 @@ The user is given three options. First, the lunch menu is recommended. Second, i
 ## Presentation Link
 
 ## Build
-### 1. Build Path
-> https://code.google.com/archive/p/json-simple/downloads
-> * You need to download json-simple-1.1.1.jar and add it to your build path for it to work
+### 1. Install build path
+    https://code.google.com/archive/p/json-simple/downloads
+Download json-simple-1.1.1.jar file
+### 2. Start Eclipse
+### 3. Right-click on the project folder and select build path.
+### 4. Click on Configure build path at the bottom.
+### 5. In the new build path window that appears, click the Libraries tab.
+### 6. Click Add External JARs on the right to attach the file downloaded above.
+
 
