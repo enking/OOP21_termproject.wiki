@@ -1,6 +1,6 @@
 Welcome to the OOP21_termproject wiki!
 # Java program to manage your daily routine:
-# Object Oriented Program
+Object Oriented Program
 
 ### 이름 메일 작성 부탁드립니다
 * 이름 : 김도연  메일: dobbidd0@gmail.com
