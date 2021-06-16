@@ -4,7 +4,7 @@ The user is given three options. First, the lunch menu is recommended. Second, i
 
 
 ## Presentation Link
-    "link address"
+    "https://youtu.be/CiwRdowz5rI"
 
 ## Build
 ### 1. Install build path
